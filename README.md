@@ -46,5 +46,15 @@
 
 - GitHub: [My GitHub](https://github.com/chvanshi)
 - LinkedIn: Add your LinkedIn profile link.
+
+- ## 🌟 What I'm Learning
+
+- Advanced Python
+- Java Programming
+- Data Structures & Algorithms
+- Web Development
+- Database Management
+- Artificial Intelligence
+-
 -
 -
