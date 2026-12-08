@@ -16,3 +16,20 @@
 🤖 Artificial Intelligence
 📊 Data Science
 💻 Software Development
+
+
+## 🙋‍♀️ About Me
+
+👋 Hi, I'm vanshika Choudhary.
+
+🎓 I am a BCA Student.
+
+💻 I am learning Programming and Software Development.
+
+🐍 Interested in Python and Java.
+
+🌐 Exploring Web Development.
+
+🤖 Interested in Artificial Intelligence and Machine Learning.
+
+🚀 My goal is to become a Professional Software Developer.
