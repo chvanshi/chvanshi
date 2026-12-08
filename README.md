@@ -33,3 +33,12 @@
 🤖 Interested in Artificial Intelligence and Machine Learning.
 
 🚀 My goal is to become a Professional Software Developer.
+
+
+## 🎯 My Goals
+
+- Improve my programming skills.
+- Build real-world projects.
+- Learn new technologies.
+- Become a Professional Software Developer.
+-
