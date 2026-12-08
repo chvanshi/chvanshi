@@ -56,5 +56,11 @@
 - Database Management
 - Artificial Intelligence
 -
+-## ⚡ Fun Facts About Me
+
+- 💡 I love learning new technologies.
+- 💻 Coding is my passion.
+- 🎯 I believe in continuous learning.
+- 🚀 Every day is a new opportunity to grow.
 -
 -
